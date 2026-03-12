@@ -57,12 +57,9 @@ Construindo **APIs, sistemas web e regras de negócio robustas** com foco em **p
 ✔ Integração entre front-end e back-end
 
 ---
-
-# 📊 GitHub Analytics
-
 <p align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=SeredaCoding&show_icons=true&theme=tokyonight&hide_border=true"/>
+<!-- <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SeredaCoding&show_icons=true&theme=tokyonight&hide_border=true"/> -->
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SeredaCoding&layout=compact&theme=tokyonight&hide_border=true"/>
 
